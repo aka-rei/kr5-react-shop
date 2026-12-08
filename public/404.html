@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>СВЕТ — переход к странице</title>
+    <script>
+      // GitHub Pages не поддерживает серверный SPA fallback.
+      // Сохраняем путь вместе с query/hash; приложение восстановит его через History API.
+      const base = "/kr5-react-shop/";
+      location.replace(base + "?__spa=" + encodeURIComponent(location.pathname + location.search + location.hash));
+    </script>
+  </head>
+  <body>
+    <p>Открываем страницу магазина…</p>
+    <noscript><p>Для магазина нужен JavaScript. <a href="/kr5-react-shop/">На главную</a></p></noscript>
+  </body>
+</html>
